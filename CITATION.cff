@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it as below. Se você usar esta biblioteca, cite conforme abaixo."
+type: dataset
+title: "prompts-visibilidade-ia: prompts para medir visibilidade em IA por nicho e intenção"
+abstract: "Library of fixed prompts to measure whether ChatGPT, Gemini, Perplexity, Claude and Google AI Mode recommend, recognize or cite a business, organized by niche (lawyers, dentists, clinics, accountants, architects, real estate, restaurants, home services and more) and by intent (discovery, comparison, local, price, reputation, entity, source), with a {cidade} marker for the city. Brazilian Portuguese with English and Spanish versions. Companion to the geo-measurement-protocol. By Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/prompts-visibilidade-ia"
+url: "https://lucasferraz.com/blog/prompts-para-medir-visibilidade-em-ia/"
+keywords:
+  - ai-visibility
+  - prompts
+  - prompt-tracking
+  - generative-engine-optimization
+  - geo
+  - aeo
+  - chatgpt
+  - gemini
+  - perplexity
+  - claude
+  - ai-mode
+  - ai-overviews
+  - share-of-voice
+  - brand-monitoring
+  - local-seo
+  - brazil
+  - portuguese
+  - dataset
