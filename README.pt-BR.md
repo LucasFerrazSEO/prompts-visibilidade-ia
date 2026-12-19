@@ -20,7 +20,7 @@ sessão, rodadas, o que conta como citação, fórmulas) está no
 [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol),
 e os dois foram feitos para uso conjunto.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Em resumo
 
@@ -34,7 +34,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | ChatGPT, Gemini, Perplexity, Claude, Google AI Mode, AI Overviews do Google |
 | Limitações | Não traz resultados e não consulta nenhuma IA por você. As respostas mudam com a cidade, a data, a conta e o modelo. Veja [Limitações](#limitações) |
 | Licença | Conteúdo CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`), ids estáveis de prompt como `dentistas-descoberta-1` |
 
 ## Sumário
@@ -907,10 +907,6 @@ request, e falha se os arquivos gerados estiverem desatualizados.
 ## Para saber mais
 
 - [Prompts para medir visibilidade em IA](https://lucasferraz.com/blog/prompts-para-medir-visibilidade-em-ia/) (Lucas Ferraz): como escrever um conjunto de prompts que mede visibilidade em IA.
-- [Pesquisa de prompts](https://lucasferraz.com/blog/pesquisa-de-prompts/) (Lucas Ferraz): como encontrar as perguntas que os clientes fazem de verdade às IAs.
-- [Método da rodada de citação](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/) (verbete do glossário, Lucas Ferraz SEO): o que é uma rodada de citação e como ela é contada.
-- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (verbete do glossário, Lucas Ferraz SEO): o que é GEO e como ele se diferencia do SEO.
-- [Teste de visibilidade em IA](https://lucasferrazseo.com/ferramentas/teste-de-visibilidade-em-ia/) (ferramenta gratuita, Lucas Ferraz SEO): uma primeira checagem de como um site aparece para as IAs.
 
 ## Repositórios relacionados
 

@@ -19,7 +19,7 @@ neutralization, rounds, what counts as a citation, formulas) is in the
 [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol),
 and the two are meant to be used together.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -33,7 +33,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | ChatGPT, Gemini, Perplexity, Claude, Google AI Mode, Google AI Overviews |
 | Limitations | It holds no results and does not query any AI for you. Answers change by city, date, account and model. See [Limitations](#limitations) |
 | License | Content CC BY 4.0, code MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`), stable prompt ids such as `dentistas-descoberta-1` |
 
 ## Contents
@@ -902,13 +902,9 @@ pull request, and fails if the generated files are out of date.
 
 ## Learn more
 
-These pages are written in Brazilian Portuguese.
+This page is written in Brazilian Portuguese.
 
 - [Prompts para medir visibilidade em IA](https://lucasferraz.com/blog/prompts-para-medir-visibilidade-em-ia/) (Lucas Ferraz): how to write a prompt set that measures AI visibility.
-- [Pesquisa de prompts](https://lucasferraz.com/blog/pesquisa-de-prompts/) (Lucas Ferraz): how to find the questions customers really ask AIs.
-- [Método da rodada de citação](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/) (glossary entry, Lucas Ferraz SEO): what a citation round is and how it is counted.
-- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (glossary entry, Lucas Ferraz SEO): what GEO is and how it differs from SEO.
-- [Teste de visibilidade em IA](https://lucasferrazseo.com/ferramentas/teste-de-visibilidade-em-ia/) (free tool, Lucas Ferraz SEO): a first check of how a site shows up for AIs.
 
 ## Related repositories
 

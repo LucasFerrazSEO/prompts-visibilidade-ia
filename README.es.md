@@ -20,7 +20,7 @@ de la sesión, rondas, qué cuenta como cita, fórmulas) está en el
 [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol),
 y los dos están pensados para usarse juntos.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## En resumen
 
@@ -34,7 +34,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | ChatGPT, Gemini, Perplexity, Claude, Google AI Mode, AI Overviews de Google |
 | Limitaciones | No incluye resultados y no consulta ninguna IA por ti. Las respuestas cambian con la ciudad, la fecha, la cuenta y el modelo. Ver [Limitaciones](#limitaciones) |
 | Licencia | Contenido CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`), ids estables de prompt como `dentistas-descoberta-1` |
 
 ## Contenido
@@ -909,13 +909,9 @@ pull request, y falla si los archivos generados están desactualizados.
 
 ## Para saber más
 
-Estas páginas están en portugués de Brasil.
+Esta página está en portugués de Brasil.
 
 - [Prompts para medir visibilidade em IA](https://lucasferraz.com/blog/prompts-para-medir-visibilidade-em-ia/) (Lucas Ferraz): cómo escribir un conjunto de prompts que mida la visibilidad en IA.
-- [Pesquisa de prompts](https://lucasferraz.com/blog/pesquisa-de-prompts/) (Lucas Ferraz): cómo encontrar las preguntas que los clientes hacen de verdad a las IA.
-- [Método da rodada de citação](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/) (entrada del glosario, Lucas Ferraz SEO): qué es una ronda de cita y cómo se cuenta.
-- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (entrada del glosario, Lucas Ferraz SEO): qué es GEO y en qué se diferencia del SEO.
-- [Teste de visibilidade em IA](https://lucasferrazseo.com/ferramentas/teste-de-visibilidade-em-ia/) (herramienta gratuita, Lucas Ferraz SEO): una primera revisión de cómo aparece un sitio para las IA.
 
 ## Repositorios relacionados
 
