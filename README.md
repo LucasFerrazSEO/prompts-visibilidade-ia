@@ -910,6 +910,7 @@ This page is written in Brazilian Portuguese.
 
 Other open source repositories by the same author:
 
+- [topical-map-seo-geo](https://github.com/LucasFerrazSEO/topical-map-seo-geo): open method, file format, validator and examples to plan which pages a site needs.
 - [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): open protocol to measure brand citation by AI, the method this library plugs into.
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): logs AI citation rounds and calculates share of voice.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): business directories for local SEO and NAP citations in Brazil and other countries.

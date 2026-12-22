@@ -912,6 +912,7 @@ request, e falha se os arquivos gerados estiverem desatualizados.
 
 Outros repositórios abertos do mesmo autor:
 
+- [topical-map-seo-geo](https://github.com/LucasFerrazSEO/topical-map-seo-geo): método aberto, formato de arquivo, validador e exemplos para planejar de quais páginas um site precisa.
 - [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): protocolo aberto para medir a citação de marca por IA, o método em que esta biblioteca se encaixa.
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): registra rodadas de citação por IA e calcula o share of voice.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): diretórios para SEO local e citações de NAP no Brasil e em outros países.

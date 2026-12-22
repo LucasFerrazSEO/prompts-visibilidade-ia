@@ -917,6 +917,7 @@ Esta página está en portugués de Brasil.
 
 Otros repositorios abiertos del mismo autor:
 
+- [topical-map-seo-geo](https://github.com/LucasFerrazSEO/topical-map-seo-geo): método abierto, formato de archivo, validador y ejemplos para planificar qué páginas necesita un sitio.
 - [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): protocolo abierto para medir la cita de marca por IA, el método en el que encaja esta biblioteca.
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): registra rondas de cita por IA y calcula el share of voice.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): directorios para SEO local y citas NAP en Brasil y otros países.
